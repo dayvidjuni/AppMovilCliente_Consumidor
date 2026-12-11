@@ -1,0 +1,23 @@
+<resources>
+    <style name="Theme.FactorySync.Base" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">@color/orange_dark</item>
+        <item name="android:colorAccent">@color/orange_dark</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+    <style name="Theme.FactorySync" parent="Theme.FactorySync.Base" />
+
+    <style name="FactorySyncHeaderTitle" parent="TextAppearance.AppCompat">
+        <item name="fontFamily">@font/space_grotesk_semibold</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="FactorySyncHeaderCaption" parent="TextAppearance.AppCompat">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>

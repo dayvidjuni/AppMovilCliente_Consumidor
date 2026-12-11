@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F7F5F0</color>
+    <color name="panel">#FFFFFF</color>
+    <color name="panel_secondary">#EFECE5</color>
+    <color name="outline">#DEDAD2</color>
+    <color name="ink">#292927</color>
+    <color name="muted">#64615C</color>
+    <color name="orange">#E76F2E</color>
+    <color name="orange_dark">#B84716</color>
+    <color name="orange_surface">#FCEDE4</color>
+    <color name="cardboard">#C99763</color>
+    <color name="packing_tape">#F5DFB9</color>
+    <color name="mustard">#E9B949</color>
+    <color name="warning_ink">#76520D</color>
+    <color name="warning_surface">#FBF0D4</color>
+    <color name="graphite">#484744</color>
+    <color name="metal">#69645D</color>
+    <color name="metal_light">#9F988D</color>
+    <color name="metal_dark">#353431</color>
+    <color name="error">#B93832</color>
+    <color name="ripple">#14292927</color>
+    <color name="chart_fill">#33E76F2E</color>
+</resources>

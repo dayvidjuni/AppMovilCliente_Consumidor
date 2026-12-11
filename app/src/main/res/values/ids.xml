@@ -1,0 +1,22 @@
+<resources>
+    <item name="tab_factory" type="id" />
+    <item name="tab_analysis" type="id" />
+    <item name="tab_scenarios" type="id" />
+    <item name="simulation_toggle" type="id" />
+    <item name="simulation_reset" type="id" />
+    <item name="occupancy_count" type="id" />
+    <item name="deposited_count" type="id" />
+    <item name="removed_count" type="id" />
+    <item name="producer_status" type="id" />
+    <item name="consumer_status" type="id" />
+    <item name="producer_pace" type="id" />
+    <item name="consumer_pace" type="id" />
+    <item name="analysis_semaphores" type="id" />
+    <item name="analysis_chart" type="id" />
+    <item name="analysis_history" type="id" />
+    <item name="capacity_slider" type="id" />
+    <item name="apply_capacity" type="id" />
+    <item name="run_producer" type="id" />
+    <item name="run_consumer" type="id" />
+    <item name="run_balanced" type="id" />
+</resources>

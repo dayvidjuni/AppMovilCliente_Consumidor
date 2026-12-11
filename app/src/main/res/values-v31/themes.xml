@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.FactorySync" parent="Theme.FactorySync.Base">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_factory_mark</item>
+    </style>
+</resources>
